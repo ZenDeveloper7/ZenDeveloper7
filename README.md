@@ -1,66 +1,50 @@
-### Hi there, I'm Zen 👋
+# Hi there, I'm Suhas
 
-> Senior Android Developer | Building, exploring, having fun
+Senior Android Developer with 6+ years of experience building Android apps with Kotlin, Jetpack Compose, and Flutter.
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=ZenDeveloper7&style=flat-square&color=orange" alt="profile views" />
-  <img src="https://img.shields.io/github/followers/ZenDeveloper7?style=social" alt="GitHub followers" />
-</p>
+I enjoy fast-moving product environments where speed and quality both matter. My default mode is ownership: understanding the customer problem, building the UI cleanly, shaping the architecture properly, and stepping into backend work when needed. Alongside Android, I like tinkering with self-hosting, Raspberry Pi setups, de-Googled workflows, and privacy-first tools.
 
----
+## What I work with
 
-## 🔧 Tech Stack
+- Kotlin
+- Jetpack Compose
+- Clean Architecture
+- Coroutines and Flow
+- Ktor
+- Flutter
+- Testing and maintainable app architecture
+- Self-hosted services and Raspberry Pi deployments
 
-**Mobile**
-![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat&logo=kotlin&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white)
+## Featured Projects
 
-**Languages**
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+### SnapNAS Mobile
 
-**Tools**
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
-![RTX 5060 Ti](https://img.shields.io/badge/NVIDIA-RTX_5060_Ti-76B900?style=flat&logo=nvidia&logoColor=white)
+A Kotlin Multiplatform mobile app for scanning documents and bills, then sending them directly to a home NAS over Tailscale. Built around a privacy-first workflow with no cloud dependency.
 
----
+Tech: Kotlin Multiplatform, Compose Multiplatform, Ktor, CameraX, Tailscale
 
-## 📱 Projects
+### MobileClaw
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| [flavour-gen](https://github.com/ZenDeveloper7/flavour-gen) | CLI tool to generate Android app flavors | Go |
-| [Flutter-Whatsapp-UI-Clone](https://github.com/ZenDeveloper7/Flutter-Whatsapp-UI-Clone) | WhatsApp UI clone | Flutter |
-| [Leet-Code-Problems-in-Kotlin](https://github.com/ZenDeveloper7/Leet-Code-Problems-in-Kotlin) | LeetCode solutions | Kotlin |
-| [InAppPurchase](https://github.com/ZenDeveloper7/InAppPurchase) | Android IAP handling | Android |
+An Android app for interacting with an OpenClaw AI gateway using modern Android architecture. Built with Compose, Hilt, Navigation, DataStore, and Ktor WebSockets.
 
----
+Tech: Kotlin, Jetpack Compose, Hilt, Ktor, DataStore
 
-## 🎮 Interests
+### flavour-gen
 
-- 🎮 **Gaming** — Valorant
-- 🎵 **Music**
-- 🎬 **Movies & Series**
-- 💰 **Finance** — Stocks, MFs, Trading
-- 🔬 **Tech & AI**
-- 🔐 **Security**
+A CLI utility built to speed up Android flavor generation and reduce repetitive project setup work.
 
----
+Tech: Go, Android tooling
 
-## 📫 Connect
+## Interests
 
-[![Medium](https://img.shields.io/badge/Medium-000000?style=flat&logo=medium&logoColor=white)](https://medium.com/@suhassrikar77)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/ZenDeveloper7)
+- Privacy-first products
+- De-Googled setups
+- Raspberry Pi and homelab services
+- Vaultwarden, Memos, Pi-hole, and self-hosting in general
+- Building premium Android experiences
 
----
+## Connect
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=ZenDeveloper7&layout=compact&theme=radical)
-
-![Zen's GitHub Stats](https://github-readme-stats.vercel.app/api?username=ZenDeveloper7&show_icons=true&theme=radical&count_private=true)
-
----
+- Email: [zenit027@proton.me](mailto:zenit027@proton.me)
+- GitHub: [ZenDeveloper7](https://github.com/ZenDeveloper7)
+- LinkedIn: [suhas-ch-189561170](https://www.linkedin.com/in/suhas-ch-189561170)
